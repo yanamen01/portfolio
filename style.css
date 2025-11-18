@@ -1,0 +1,344 @@
+@charset "UTF-8";
+
+html {
+  font-size: 100%;
+}
+body {
+  font-family: "Times New Roman";
+  background-color: #ecece7;
+}
+a {
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+}
+li {
+  list-style: none;
+}
+
+.wrapper {
+  max-width: 960px;
+  margin: 0 auto 130px auto;
+  font-size: 0.9rem;
+  padding: 0 4%;
+}
+.site-title {
+  line-height: 1px;
+}
+.site-title a {
+  display: block;
+}
+.site-title a img{
+  width: 300px;
+  height: auto;
+}
+.sec-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 65px;
+  color:#a28d69
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 横3枚 */
+  gap: 16px; /* 写真の間の余白 */
+  max-width: 960px; /* 全体の幅（調整自由） */
+  margin: 0 auto;   /* 中央揃え */
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3; /* 好きな比率で統一 */
+  object-fit: contain; /* ← 全体が必ず入る */
+   /* 余白が出るので背景色を追加するのが綺麗 */
+  transition: 0.3s;
+}
+
+.gallery img:hover{
+  transform: scale(1.05);
+  opacity: 0.8;
+}
+.talkygo{
+  display: flex;
+}
+.talkygo img{
+  max-width: 960px;
+  width: 250px;
+  height: auto;
+}
+.app-menu{
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.app-menu img{
+  max-width: 960px;
+  width: 200px;
+  height: auto;
+  border-radius: 15px;
+}
+.photo-text-box{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: 30px;
+}
+
+.photo-text-box img{
+  width: 200px;
+  border-radius: 15px;
+  margin-left: 130px;
+}
+.text-area{
+  max-width: 960px;
+}
+.text-area p{
+  margin-top: 20px;
+}
+/* 上：写真、下：文字の縦デザイン */
+.photo-text-vertical {
+  display: flex;
+  flex-direction: column; /* 上下 */
+  align-items: center;    /* 中央揃え */
+  text-align: center;
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.photo-text-vertical img {
+  width: 80%;
+  max-width: 500px;
+  height: auto;
+}
+.photo-text-vertical p{
+  margin-top: 40px;
+  font-size: 1.2rem;
+}
+
+.text-area-vertical {
+  width: 90%;
+}
+.profile{
+  display: flex;
+  justify-content: space-between;
+}
+.profile p{
+  margin-top: 20px;
+  font-size: 1rem;
+}
+.three-box {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* 写真同士の間隔 */
+  margin: 40px 0;
+}
+
+.three-box .item {
+  text-align: center;
+  width: 30%; /* 横3つにする */
+}
+
+.three-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.three-box p {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #333;
+}
+
+
+
+
+/*-------------------------------------------
+ヘッダー
+-------------------------------------------*/
+#header {
+  max-width: 960px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 270px;
+  margin: 0 auto;
+  padding: 0 4%;
+}
+#header ul {
+  display: flex;
+  padding: 10px 0;
+  }
+#header li {
+  font-size: 1.5rem;
+  margin-left: 30px;
+}
+#header li a{
+  color:#a28d69;
+}
+#header li img.icon {
+  width: 20px;
+}
+
+/*-------------------------------------------
+Mainvisual
+-------------------------------------------*/
+#mainvisual {
+  margin-bottom: 80px;
+}
+#mainvisual img {
+  width: 100%;
+  max-width: 1920px;
+  height: 420px;
+  object-fit: cover;
+}
+
+/*-------------------------------------------
+About
+-------------------------------------------*/
+#about ul {
+  margin-bottom: 30px;
+}
+#about li:first-child {
+  margin-bottom: 30px;
+}
+#about p {
+  text-align:justify;
+}
+
+/*-------------------------------------------
+Works
+-------------------------------------------*/
+#works ul {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+#works li {
+  width: 10%;
+  margin-bottom: 23px;
+}
+
+
+/*-------------------------------------------
+フッター
+-------------------------------------------*/
+#footer {
+  background-color: #24292e;
+  color: #fff;
+  font-size: 0.5rem;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+/*-------------------------------------------
+SP
+-------------------------------------------*/
+@media screen and (max-width: 600px) {
+  .wrapper {
+    margin-bottom: 70px;
+  }
+
+  .site-title {
+    margin-top: 20px;
+  }
+
+  .sec-title {
+    margin-bottom: 40px;
+  }
+
+  /*-------------------------------------------
+  ヘッダー
+  -------------------------------------------*/
+  #header {
+    max-width: 100%;
+    height: auto;
+    flex-direction: column;
+  }
+
+  #header li {
+    font-size: 0.8rem;
+    margin-left: 20px;
+  }
+
+  #header li:first-child {
+    margin-left: 0;
+  }
+
+  /*-------------------------------------------
+  Works
+  -------------------------------------------*/
+  #works ul {
+    flex-direction: column;
+  }
+
+  #works li {
+    width: 100%;
+  }
+
+  /*-------------------------------------------
+  News
+  -------------------------------------------*/
+  .profile img {
+    width: 70%; /* スマホでは大きめに */
+    max-width: 300px;
+  }
+
+  .profile div {
+    width: 90%;
+  }
+
+  .profile h2 {
+    font-size: 1.4rem;
+  }
+
+  .profile p {
+    font-size: 1rem;
+  }
+  /*-------------------------------------------
+  TalkyGo ページ（崩れ防止）
+  -------------------------------------------*/
+  .photo-text-box {
+    flex-direction: column;
+    text-align: center;
+    margin: 20px;
+    gap: 20px;
+  }
+
+  .photo-text-box img {
+    width: 80%;
+    margin-left: 0;
+  }
+
+  .text-area {
+    width: 100%;
+  }
+
+  /* メニュー画像を1列に */
+  .app-menu {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .app-menu img {
+    width: 80%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .three-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .three-box .item {
+    width: 80%; /* 写真を大きく見せる */
+  }
+
+  .three-box p {
+    font-size: 1.1rem;
+  }
+}
